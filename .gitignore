@@ -10,11 +10,24 @@ build/
 venv/
 env/
 
-# Pipeline artifacts
-.artifacts/
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Worktrees
+# Pipeline / tooling artifacts
+.artifacts/
 .worktrees/
+.codeaf/
+.furrow/
+.furrowpolicy
+.plandb/
+.plandb.db
+*.db
+*.db-shm
+*.db-wal
 
 # Environment files
 .env
